@@ -87,7 +87,7 @@ window.FEED_PAPERS = [
         "link": "https://arxiv.org/abs/2512.01463",
         "authors": "Jan-Frederik Schulte, Benjamin Ramhorst, Chang Sun, Jovan Mitrevski, Nicolò Ghielmetti et al.",
         "authorCount": 53,
-        "journal": ""
+        "journal": "ACM Trans.Reconf.Tech.Syst. 19, 19 (2026)"
     },
     {
         "title": "Building Machine Learning Challenges for Anomaly Detection in Science",
