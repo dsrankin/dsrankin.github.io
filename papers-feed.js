@@ -2,6 +2,14 @@
 // add papers missing from INSPIRE to papers-data.js instead.
 window.FEED_PAPERS = [
     {
+        "title": "Fast Machine Learning for Science: A Roadmap",
+        "published": "2026-12-22",
+        "link": "https://arxiv.org/abs/2612.37467",
+        "authors": "Javier Duarte, Ryan Kastner, Thea Aarrestad, Gert Cauwenberghs, Yuan-Tang Chou et al.",
+        "authorCount": 261,
+        "journal": ""
+    },
+    {
         "title": "SuperJEPA: Pretraining with a Supervision-Augmented Joint-Embedding Predictive Architecture for High Energy Physics",
         "published": "2026-10-26",
         "link": "https://arxiv.org/abs/2610.36121",
@@ -152,13 +160,5 @@ window.FEED_PAPERS = [
         "authors": "Ryan Raikman, Eric A. Moreno, Ekaterina Govorkova, Ethan J. Marx, Alec Gunny, William Benoit, Deep Chatterjee, Rafia Omer, Muhammed Saleem, Dylan Rankin, Michael W. Coughlin, Philip C. Harris, Erik Katsavounidis",
         "authorCount": 13,
         "journal": "Mach.Learn.Sci.Tech. 5, 025020 (2024)"
-    },
-    {
-        "title": "Demonstration of machine learning-assisted low-latency noise regression in gravitational wave detectors",
-        "published": "2023-06-20",
-        "link": "https://arxiv.org/abs/2306.11366",
-        "authors": "Muhammed Saleem, Alec Gunny, Chia-Jui Chou, Li-Cheng Yang, Shu-Wei Yeh, Andy H.Y. Chen, Ryan Magee, William Benoit, Tri Nguyen, Pinchen Fan, Deep Chatterjee, Ethan Marx, Eric Moreno, Rafia Omer, Ryan Raikman, Dylan Rankin, Ritwik Sharma, Michael Coughlin, Philip Harris, Erik Katsavounidis",
-        "authorCount": 20,
-        "journal": "Class.Quant.Grav. 41, 195024 (2024)"
     }
 ];
